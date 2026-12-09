@@ -30,7 +30,6 @@ class _NotesPageState extends State<NotesPage> {
   final TextEditingController controller = TextEditingController();
   final List<String> notes = [];
 
-  // номер заметки, которую сейчас меняем. null — обычное добавление
   int? editIndex;
 
   void saveNote() {
